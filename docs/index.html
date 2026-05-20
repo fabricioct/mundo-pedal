@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Documentos Mundo Pedal</title>
+  <title>Portal Mundo Pedal</title>
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -17,64 +17,68 @@
       display: flex;
       justify-content: center;
       align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
     }
 
     .container {
       background: #ffffff;
-      padding: 30px;
+      padding: 35px;
       border-radius: 12px;
       width: 100%;
-      max-width: 420px;
+      max-width: 450px;
       box-shadow: 0 6px 15px rgba(0,0,0,0.12);
       text-align: center;
     }
 
     h1 {
-      margin-bottom: 24px;
-      font-size: 22px;
+      margin-bottom: 30px;
+      font-size: 26px;
       color: #263238;
     }
 
-    ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
 
-    li {
-      margin: 14px 0;
-    }
-
-    a {
+    .menu a {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      padding: 14px;
-      background: #eb5d0dff; /* cor padrão */
+      gap: 12px;
+      padding: 16px;
+      background: #eb5d0d;
       color: #ffffff;
       text-decoration: none;
       border-radius: 8px;
       font-weight: bold;
+      font-size: 16px;
       transition: all 0.3s ease;
     }
 
-    a i {
-      font-size: 18px;
+    .menu a:hover {
+      background: #c94f0b;
+      transform: translateY(-2px);
     }
 
-    a:hover {
-      background: #c94f0b; /* variação para hover */
-   
+    .menu i {
+      font-size: 20px;
     }
 
     @media (max-width: 480px) {
-      h1 {
-        font-size: 18px;
+      .container {
+        padding: 25px;
       }
-      a {
-        font-size: 14px;
-        padding: 12px;
+
+      h1 {
+        font-size: 22px;
+      }
+
+      .menu a {
+        font-size: 15px;
+        padding: 14px;
       }
     }
   </style>
@@ -82,51 +86,23 @@
 <body>
 
   <div class="container">
-    <h1>Documentos Mundo Pedal</h1>
-    <ul>
-      <li>
-        <a href="https://mundopedal.com.br/docs/fechamento-caixa.pdf" target="_blank">
-          <i class="fa-solid fa-file-invoice-dollar"></i>
-          Fechamento de Caixa
-        </a>
-      </li>
-      <li>
-        <a href="https://mundopedal.com.br/docs/etiqueta-correio-formulario.pdf" target="_blank">
-          <i class="fa-solid fa-box"></i>
-          Etiqueta Correios
-        </a>
-      </li>
-      <li>
-        <a href="https://mundopedal.com.br/docs/cartao-visita-pirapora.pdf" target="_blank">
-          <i class="fa-solid fa-address-card"></i>
-          Cartão de Visita Pirapora
-        </a>
-      </li>
-	  <li>
-        <a href="https://mundopedal.com.br/docs/cartao-visita-buritizeiro.pdf" target="_blank">
-          <i class="fa-solid fa-address-card"></i>
-          Cartão de Visita Buritizeiro
-        </a>
-      </li>
-      <li>
-        <a href="https://mundopedal.com.br/docs/dicas-bicicleta-eletrica.pdf" target="_blank">
-          <i class="fa-solid fa-bicycle"></i>
-          Dicas Bicicleta Elétrica
-        </a>
-      </li>
-	   <li>
-        <a href="https://mundopedal.com.br/docs/etiqueta-preco-bicicleta.pdf" target="_blank">
-          <i class="fa-solid fa-bicycle"></i>
-          Etiqueta preço bicicleta
-        </a>
-      </li>
-	  <li>
-        <a href="https://mundopedal.com.br/docs/recibo-compra-pirapora.pdf" target="_blank">
-          <i class="fa-solid fa-bicycle"></i>
-          Recibo compra Pirapora
-        </a>
-      </li>
-    </ul>
+
+    <h1>Portal Mundo Pedal</h1>
+
+    <div class="menu">
+
+      <a href="manual/index.html">
+        <i class="fa-solid fa-book"></i>
+        Área de Manuais
+      </a>
+
+      <a href="interno/index.html">
+        <i class="fa-solid fa-building"></i>
+        Área Interna
+      </a>
+
+    </div>
+
   </div>
 
 </body>
